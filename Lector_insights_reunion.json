@@ -7,10 +7,10 @@
         "operation": "download",
         "fileId": {
           "__rl": true,
-          "value": "1w9SU8UjbKWfWPRgmRnvy2iIv7deLissxj11Ler3PF5M",
+          "value": "TU_ID_DE_GOOGLE_DOC",
           "mode": "list",
-          "cachedResultName": "Notes / Bitacora",
-          "cachedResultUrl": "https://docs.google.com/document/d/1w9SU8UjbKWfWPRgmRnvy2iIv7deLissxj11Ler3PF5M/edit?usp=drivesdk"
+          "cachedResultName": "Documento de origen",
+          "cachedResultUrl": "https://docs.google.com/document/d/TU_ID_DE_GOOGLE_DOC/edit?usp=drivesdk"
         },
         "binaryPropertyName": "=data ",
         "options": {
@@ -37,17 +37,17 @@
         "operation": "append",
         "documentId": {
           "__rl": true,
-          "value": "1gkqJjFLw5nuVM4RWe-qKujZXtzKL4WmMGiWZepAVDC8",
+          "value": "TU_ID_DE_GOOGLE_SHEET",
           "mode": "list",
           "cachedResultName": "Insights Generados",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1gkqJjFLw5nuVM4RWe-qKujZXtzKL4WmMGiWZepAVDC8/edit?usp=drivesdk"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/TU_ID_DE_GOOGLE_SHEET/edit?usp=drivesdk"
         },
         "sheetName": {
           "__rl": true,
           "value": "gid=0",
           "mode": "list",
           "cachedResultName": "Resultados IA",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1gkqJjFLw5nuVM4RWe-qKujZXtzKL4WmMGiWZepAVDC8/edit#gid=0"
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/TU_ID_DE_GOOGLE_SHEET/edit#gid=0"
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -127,7 +127,7 @@
     {
       "parameters": {
         "operation": "get",
-        "documentURL": "https://docs.google.com/document/d/1w9SU8UjbKWfWPRgmRnvy2iIv7deLissxj11Ler3PF5M/edit?tab=t.0#heading=h.72hpetlqlftg"
+        "documentURL": "https://docs.google.com/document/d/TU_ID_DE_GOOGLE_DOC/edit"
       },
       "type": "n8n-nodes-base.googleDocs",
       "typeVersion": 2,
@@ -230,8 +230,7 @@
   },
   "versionId": "6062d0a5-e29a-40b5-b944-74b0af9dd3b8",
   "meta": {
-    "templateCredsSetupCompleted": true,
-    "instanceId": "abaf886a599ddc06e1c6c6ef427814ad53a570a178e633dea05a8e4e6095ec22"
+    "templateCredsSetupCompleted": true
   },
   "id": "a3LZybqrTMg1PzRN",
   "tags": []

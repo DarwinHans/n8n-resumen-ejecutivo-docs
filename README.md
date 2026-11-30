@@ -20,3 +20,14 @@ graph LR
 A[Manual Trigger] --> B[Leer Google Docs]
 B --> C[Procesar con OpenAI]
 C --> D[Guardar en Google Sheets]
+```
+
+---
+
+## Configuración
+
+1. Importa `Lector_insights_reunion.json` en n8n.
+2. Reemplaza los valores de ejemplo por los tuyos:
+   - `TU_ID_DE_GOOGLE_DOC`: ID del documento de Google Docs que se va a resumir.
+   - `TU_ID_DE_GOOGLE_SHEET`: ID de la hoja de Google Sheets donde se guardan los resultados.
+3. Crea y asigna las credenciales de Google Drive, Google Docs, Google Sheets y OpenAI. El archivo no trae secretos, solo los nombres de las credenciales.
